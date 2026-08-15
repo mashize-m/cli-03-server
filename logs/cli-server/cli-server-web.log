@@ -1,0 +1,123 @@
+2023-05-20 10:46:42,620 DEBUG 24092 app的debug的信息
+2023-05-20 10:46:45,791 DEBUG 24092 [-/127.0.0.1/-/6ms GET /] [controller.home] 这是controller里边的debug
+2023-05-20 10:46:45,792 DEBUG 24092 [-/127.0.0.1/-/7ms GET /] 这是service中的debug
+2023-05-20 10:48:54,395 DEBUG 32888 app的debug的信息
+2023-05-20 10:49:07,826 DEBUG 29552 app的debug的信息
+2023-05-20 10:49:22,692 DEBUG 41868 app的debug的信息
+2023-05-20 10:49:27,961 DEBUG 40860 app的debug的信息
+2023-05-20 10:50:11,710 DEBUG 38824 app的debug的信息
+2023-05-20 10:50:29,731 DEBUG 41628 app的debug的信息
+2023-05-20 10:51:10,643 DEBUG 41580 app的debug的信息
+2023-05-20 10:52:52,115 DEBUG 25776 app的debug的信息
+2023-05-20 10:53:00,419 DEBUG 31528 app的debug的信息
+2023-05-20 11:19:13,329 DEBUG 33964 app的debug的信息
+2023-05-20 11:21:04,873 DEBUG 43828 app的debug的信息
+2023-05-20 11:22:04,068 DEBUG 43924 app的debug的信息
+2023-05-20 11:22:30,508 DEBUG 15224 app的debug的信息
+2023-05-20 11:22:50,935 DEBUG 4292 app的debug的信息
+2023-05-20 11:27:36,160 DEBUG 22476 app的debug的信息
+2023-05-20 11:29:31,972 DEBUG 16040 app的debug的信息
+2023-05-20 11:29:44,052 DEBUG 42144 app的debug的信息
+2023-05-20 11:29:53,293 DEBUG 43952 app的debug的信息
+2023-05-20 11:32:26,555 DEBUG 42484 app的debug的信息
+2023-05-20 11:33:02,204 DEBUG 41792 app的debug的信息
+2023-05-20 11:33:38,203 DEBUG 43928 app的debug的信息
+2023-05-20 11:33:39,645 DEBUG 19944 app的debug的信息
+2023-05-20 11:34:37,862 DEBUG 40852 app的debug的信息
+2023-05-20 11:34:48,423 DEBUG 43632 app的debug的信息
+2023-05-20 11:34:52,818 DEBUG 22488 app的debug的信息
+2023-05-20 11:35:15,361 DEBUG 33904 app的debug的信息
+2023-05-20 11:35:48,952 DEBUG 40352 app的debug的信息
+2023-05-20 11:36:07,857 DEBUG 43324 app的debug的信息
+2023-05-20 11:39:15,926 DEBUG 43308 app的debug的信息
+2023-05-20 11:42:41,545 DEBUG 39568 app的debug的信息
+2023-05-20 11:42:56,452 DEBUG 21148 app的debug的信息
+2023-05-20 11:44:20,647 DEBUG 43720 app的debug的信息
+2023-05-20 11:44:22,339 DEBUG 44768 app的debug的信息
+2023-05-20 11:45:55,575 DEBUG 43556 app的debug的信息
+2023-05-20 11:46:08,921 WARN 43556 [-/127.0.0.1/-/15ms POST /v1/project] missing csrf token. See https://eggjs.org/zh-cn/core/security.html#安全威胁csrf的防范
+2023-05-20 11:46:08,924 WARN 43556 [-/127.0.0.1/-/18ms POST /v1/project] nodejs.ForbiddenError: missing csrf token
+    at Object.throw (E:\self-file\cli-server\node_modules\koa\lib\context.js:97:11)
+    at Object.assertCsrf (E:\self-file\cli-server\node_modules\egg-security\app\extend\context.js:163:32)
+    at csrf (E:\self-file\cli-server\node_modules\egg-security\lib\middlewares\csrf.js:39:9)
+    at dispatch (E:\self-file\cli-server\node_modules\egg-security\node_modules\koa-compose\index.js:42:32)
+    at E:\self-file\cli-server\node_modules\egg-security\node_modules\koa-compose\index.js:34:12
+    at dispatch (E:\self-file\cli-server\node_modules\koa\node_modules\koa-compose\index.js:42:32)
+    at session (E:\self-file\cli-server\node_modules\koa-session\index.js:41:13)
+    at dispatch (E:\self-file\cli-server\node_modules\koa\node_modules\koa-compose\index.js:42:32)
+    at overrideMethod (E:\self-file\cli-server\node_modules\koa-override\index.js:38:12)
+    at dispatch (E:\self-file\cli-server\node_modules\koa\node_modules\koa-compose\index.js:42:32)
+message: "missing csrf token"
+pid: 43556
+hostname: LAPTOP-08ARCM7J
+
+2023-05-20 11:46:15,692 DEBUG 44548 app的debug的信息
+2023-05-20 11:47:36,342 DEBUG 42096 app的debug的信息
+2023-05-20 11:47:49,043 DEBUG 39288 app的debug的信息
+2023-05-20 11:52:07,131 DEBUG 40860 app的debug的信息
+2023-05-20 13:24:58,656 ERROR 44748 [-/127.0.0.1/-/7ms GET /v1/project/getTemplateAll] nodejs.ER_NO_SUCH_TABLEError: ER_NO_SUCH_TABLE: Table 'test-egg.cli' doesn't exist
+    at Query.Sequence._packetToError (E:\self-file\cli-server\node_modules\mysql\lib\protocol\sequences\Sequence.js:47:14)
+    at Query.ErrorPacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\sequences\Query.js:79:18)
+    at Protocol._parsePacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Protocol.js:291:23)
+    at Parser._parsePacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Parser.js:433:10)
+    at Parser.write (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Parser.js:43:10)
+    at Protocol.write (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Protocol.js:38:16)
+    at Socket.<anonymous> (E:\self-file\cli-server\node_modules\mysql\lib\Connection.js:88:28)
+    at Socket.<anonymous> (E:\self-file\cli-server\node_modules\mysql\lib\Connection.js:526:10)
+    at Socket.emit (events.js:375:28)
+    at addChunk (internal/streams/readable.js:290:12)
+    --------------------
+    at Pool.query (E:\self-file\cli-server\node_modules\mysql\lib\Pool.js:199:23)
+    at E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:29:7
+    at new Promise (<anonymous>)
+    at Pool.<anonymous> (E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:12:10)
+    at Pool.ret [as query] (E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:56:34)
+    at RDSClient.proto._query (E:\self-file\cli-server\node_modules\ali-rds\lib\client.js:38:20)
+    at RDSClient.proto.query (E:\self-file\cli-server\node_modules\ali-rds\lib\operator.js:54:29)
+    at proto.query.next (<anonymous>)
+    at onFulfilled (E:\self-file\cli-server\node_modules\co\index.js:65:19)
+    at E:\self-file\cli-server\node_modules\co\index.js:54:5
+    sql: SELECT * FROM `cli`
+code: "ER_NO_SUCH_TABLE"
+errno: 1146
+sqlMessage: "Table 'test-egg.cli' doesn't exist"
+sqlState: "42S02"
+index: 0
+sql: "SELECT * FROM `cli`"
+name: "ER_NO_SUCH_TABLEError"
+pid: 44748
+hostname: LAPTOP-08ARCM7J
+
+2023-05-29 20:05:41,884 ERROR 26080 [-/127.0.0.1/-/3ms GET /v1/project/getTemplateAllByType] nodejs.ER_PARSE_ERRORError: ER_PARSE_ERROR: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?)' at line 1
+    at Query.Sequence._packetToError (E:\self-file\cli-server\node_modules\mysql\lib\protocol\sequences\Sequence.js:47:14)
+    at Query.ErrorPacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\sequences\Query.js:79:18)
+    at Protocol._parsePacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Protocol.js:291:23)
+    at Parser._parsePacket (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Parser.js:433:10)
+    at Parser.write (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Parser.js:43:10)
+    at Protocol.write (E:\self-file\cli-server\node_modules\mysql\lib\protocol\Protocol.js:38:16)
+    at Socket.<anonymous> (E:\self-file\cli-server\node_modules\mysql\lib\Connection.js:88:28)
+    at Socket.<anonymous> (E:\self-file\cli-server\node_modules\mysql\lib\Connection.js:526:10)
+    at Socket.emit (events.js:375:28)
+    at addChunk (internal/streams/readable.js:290:12)
+    --------------------
+    at Pool.query (E:\self-file\cli-server\node_modules\mysql\lib\Pool.js:199:23)
+    at E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:29:7
+    at new Promise (<anonymous>)
+    at Pool.<anonymous> (E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:12:10)
+    at Pool.ret [as query] (E:\self-file\cli-server\node_modules\ali-rds\node_modules\pify\index.js:56:34)
+    at RDSClient.proto._query (E:\self-file\cli-server\node_modules\ali-rds\lib\client.js:38:20)
+    at RDSClient.proto.query (E:\self-file\cli-server\node_modules\ali-rds\lib\operator.js:54:29)
+    at proto.query.next (<anonymous>)
+    at onFulfilled (E:\self-file\cli-server\node_modules\co\index.js:65:19)
+    at E:\self-file\cli-server\node_modules\co\index.js:54:5
+    sql: select * from cli where type=(?)
+code: "ER_PARSE_ERROR"
+errno: 1064
+sqlMessage: "You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '?)' at line 1"
+sqlState: "42000"
+index: 0
+sql: "select * from cli where type=(?)"
+name: "ER_PARSE_ERRORError"
+pid: 26080
+hostname: LAPTOP-08ARCM7J
+

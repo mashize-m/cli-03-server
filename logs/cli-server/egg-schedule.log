@@ -1,0 +1,624 @@
+2023-05-20 10:46:42,821 INFO 30176 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 63797181ms at 2023-05-21 04:30:00.002
+2023-05-20 10:46:42,822 INFO 30176 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 47597179ms at 2023-05-21 00:00:00.001
+2023-05-20 10:46:42,822 INFO 30176 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 47598178ms at 2023-05-21 00:00:01.000
+2023-05-20 10:46:42,619 INFO 24092 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:46:42,619 INFO 24092 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:46:42,619 INFO 24092 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:48:54,394 INFO 32888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:48:54,394 INFO 32888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:48:54,394 INFO 32888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:49:07,824 INFO 29552 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:49:07,825 INFO 29552 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:49:07,825 INFO 29552 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:49:22,691 INFO 41868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:49:22,691 INFO 41868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:49:22,692 INFO 41868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:49:27,960 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:49:27,960 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:49:27,960 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:50:11,709 INFO 38824 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:50:11,709 INFO 38824 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:50:11,709 INFO 38824 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:50:29,730 INFO 41628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:50:29,731 INFO 41628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:50:29,731 INFO 41628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:51:10,641 INFO 41580 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:51:10,642 INFO 41580 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:51:10,642 INFO 41580 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:52:52,114 INFO 25776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:52:52,114 INFO 25776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:52:52,114 INFO 25776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 10:53:00,419 INFO 31528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 10:53:00,419 INFO 31528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 10:53:00,419 INFO 31528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:19:13,328 INFO 33964 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:19:13,328 INFO 33964 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:19:13,328 INFO 33964 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:21:04,872 INFO 43828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:21:04,872 INFO 43828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:21:04,872 INFO 43828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:22:04,067 INFO 43924 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:22:04,067 INFO 43924 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:22:04,067 INFO 43924 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:22:30,507 INFO 15224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:22:30,507 INFO 15224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:22:30,507 INFO 15224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:22:50,934 INFO 4292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:22:50,934 INFO 4292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:22:50,934 INFO 4292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:27:36,159 INFO 22476 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:27:36,159 INFO 22476 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:27:36,159 INFO 22476 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:29:31,971 INFO 16040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:29:31,971 INFO 16040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:29:31,971 INFO 16040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:29:44,051 INFO 42144 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:29:44,051 INFO 42144 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:29:44,051 INFO 42144 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:29:53,293 INFO 43952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:29:53,293 INFO 43952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:29:53,293 INFO 43952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:32:26,554 INFO 42484 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:32:26,554 INFO 42484 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:32:26,554 INFO 42484 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:33:02,202 INFO 41792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:33:02,202 INFO 41792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:33:02,202 INFO 41792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:33:38,202 INFO 43928 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:33:38,202 INFO 43928 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:33:38,202 INFO 43928 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:33:39,644 INFO 19944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:33:39,644 INFO 19944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:33:39,644 INFO 19944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:34:37,861 INFO 40852 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:34:37,861 INFO 40852 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:34:37,861 INFO 40852 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:34:48,422 INFO 43632 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:34:48,422 INFO 43632 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:34:48,422 INFO 43632 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:34:52,818 INFO 22488 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:34:52,818 INFO 22488 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:34:52,818 INFO 22488 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:35:15,360 INFO 33904 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:35:15,360 INFO 33904 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:35:15,360 INFO 33904 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:35:48,952 INFO 40352 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:35:48,952 INFO 40352 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:35:48,952 INFO 40352 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:36:07,857 INFO 43324 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:36:07,857 INFO 43324 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:36:07,857 INFO 43324 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:39:15,925 INFO 43308 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:39:15,925 INFO 43308 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:39:15,925 INFO 43308 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:42:41,544 INFO 39568 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:42:41,544 INFO 39568 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:42:41,544 INFO 39568 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:42:56,452 INFO 21148 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:42:56,452 INFO 21148 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:42:56,452 INFO 21148 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:44:20,647 INFO 43720 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:44:20,647 INFO 43720 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:44:20,647 INFO 43720 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:44:22,338 INFO 44768 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:44:22,338 INFO 44768 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:44:22,338 INFO 44768 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:45:55,574 INFO 43556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:45:55,574 INFO 43556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:45:55,574 INFO 43556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:46:15,692 INFO 44548 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:46:15,692 INFO 44548 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:46:15,692 INFO 44548 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:47:36,341 INFO 42096 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:47:36,341 INFO 42096 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:47:36,341 INFO 42096 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:47:49,043 INFO 39288 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:47:49,043 INFO 39288 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:47:49,043 INFO 39288 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:52:07,130 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:52:07,130 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:52:07,130 INFO 40860 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:52:11,547 INFO 44492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:52:11,547 INFO 44492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:52:11,547 INFO 44492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 11:52:14,440 INFO 28024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 11:52:14,440 INFO 28024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 11:52:14,440 INFO 28024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:24:23,198 INFO 38916 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 54336804ms at 2023-05-21 04:30:00.001
+2023-05-20 13:24:23,198 INFO 38916 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 38136802ms at 2023-05-21 00:00:00.000
+2023-05-20 13:24:23,198 INFO 38916 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 38137802ms at 2023-05-21 00:00:01.000
+2023-05-20 13:24:22,947 INFO 18080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:24:22,948 INFO 18080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:24:22,948 INFO 18080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:24:56,998 INFO 44748 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:24:56,998 INFO 44748 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:24:56,998 INFO 44748 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:27:20,889 INFO 44392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:27:20,889 INFO 44392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:27:20,889 INFO 44392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:30:27,171 INFO 17064 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 53972831ms at 2023-05-21 04:30:00.002
+2023-05-20 13:30:27,172 INFO 17064 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 37772829ms at 2023-05-21 00:00:00.001
+2023-05-20 13:30:27,172 INFO 17064 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 37773828ms at 2023-05-21 00:00:01.000
+2023-05-20 13:30:26,905 INFO 3164 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:30:26,905 INFO 3164 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:30:26,905 INFO 3164 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:31:41,461 INFO 44528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:31:41,461 INFO 44528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:31:41,461 INFO 44528 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:31:43,561 INFO 44156 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:31:43,561 INFO 44156 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:31:43,561 INFO 44156 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:32:04,605 INFO 44468 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:32:04,605 INFO 44468 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:32:04,605 INFO 44468 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:38:53,632 INFO 44776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:38:53,632 INFO 44776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:38:53,632 INFO 44776 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:00,781 INFO 38268 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:00,781 INFO 38268 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:00,781 INFO 38268 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:05,569 INFO 39644 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:05,569 INFO 39644 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:05,569 INFO 39644 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:07,065 INFO 44764 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:07,065 INFO 44764 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:07,065 INFO 44764 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:33,752 INFO 1820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:33,752 INFO 1820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:33,752 INFO 1820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:45,005 INFO 42588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:45,005 INFO 42588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:45,005 INFO 42588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:39:51,122 INFO 10452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:39:51,122 INFO 10452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:39:51,122 INFO 10452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:40:00,301 INFO 32244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:40:00,301 INFO 32244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:40:00,301 INFO 32244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:40:46,754 INFO 44224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:40:46,754 INFO 44224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:40:46,754 INFO 44224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:40:50,872 INFO 11168 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:40:50,872 INFO 11168 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:40:50,872 INFO 11168 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:41:56,416 INFO 43784 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:41:56,416 INFO 43784 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:41:56,416 INFO 43784 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:42:01,780 INFO 44736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:42:01,780 INFO 44736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:42:01,780 INFO 44736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:42:54,319 INFO 44188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:42:54,319 INFO 44188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:42:54,319 INFO 44188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:08,671 INFO 38264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:08,671 INFO 38264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:08,671 INFO 38264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:12,970 INFO 43536 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:12,970 INFO 43536 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:12,970 INFO 43536 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:29,812 INFO 21620 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:29,812 INFO 21620 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:29,812 INFO 21620 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:37,113 INFO 4816 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:37,114 INFO 4816 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:37,114 INFO 4816 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:38,803 INFO 10956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:38,804 INFO 10956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:38,804 INFO 10956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:43:55,436 INFO 40076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:43:55,436 INFO 40076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:43:55,436 INFO 40076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:44:04,192 INFO 37628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:44:04,192 INFO 37628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:44:04,192 INFO 37628 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:44:08,275 INFO 30392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:44:08,275 INFO 30392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:44:08,275 INFO 30392 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:45:33,450 INFO 26060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:45:33,450 INFO 26060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:45:33,450 INFO 26060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:47:37,127 INFO 42700 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 52942875ms at 2023-05-21 04:30:00.002
+2023-05-20 13:47:37,127 INFO 42700 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 36742873ms at 2023-05-21 00:00:00.000
+2023-05-20 13:47:37,127 INFO 42700 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 36743873ms at 2023-05-21 00:00:01.000
+2023-05-20 13:47:36,863 INFO 34416 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:47:36,863 INFO 34416 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:47:36,863 INFO 34416 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:47:49,350 INFO 44248 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:47:49,350 INFO 44248 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:47:49,350 INFO 44248 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:47:51,778 INFO 23040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:47:51,778 INFO 23040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:47:51,778 INFO 23040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:51:32,576 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:51:32,576 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:51:32,576 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:51:40,220 INFO 44272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:51:40,220 INFO 44272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:51:40,220 INFO 44272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:51:51,328 INFO 44080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:51:51,328 INFO 44080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:51:51,328 INFO 44080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:52:01,678 INFO 44856 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:52:01,678 INFO 44856 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:52:01,678 INFO 44856 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:52:28,218 INFO 43896 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:52:28,218 INFO 43896 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:52:28,218 INFO 43896 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:52:43,721 INFO 7976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:52:43,721 INFO 7976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:52:43,721 INFO 7976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:52:56,663 INFO 21192 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:52:56,663 INFO 21192 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:52:56,663 INFO 21192 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:53:37,216 INFO 41780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:53:37,216 INFO 41780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:53:37,216 INFO 41780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:54:25,534 INFO 42056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:54:25,534 INFO 42056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:54:25,534 INFO 42056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:54:27,029 INFO 3232 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:54:27,029 INFO 3232 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:54:27,029 INFO 3232 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:54:39,840 INFO 39376 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:54:39,840 INFO 39376 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:54:39,840 INFO 39376 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:54:45,886 INFO 44292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:54:45,886 INFO 44292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:54:45,886 INFO 44292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:55:09,439 INFO 28344 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:55:09,439 INFO 28344 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:55:09,439 INFO 28344 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:56:45,015 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:56:45,015 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:56:45,015 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:56:50,586 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:56:50,587 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:56:50,587 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:56:52,058 INFO 45976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:56:52,058 INFO 45976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:56:52,058 INFO 45976 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:57:15,353 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:57:15,353 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:57:15,353 INFO 42404 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 13:57:19,654 INFO 40952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 13:57:19,654 INFO 40952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 13:57:19,654 INFO 40952 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:00:05,842 INFO 43716 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:00:05,842 INFO 43716 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:00:05,842 INFO 43716 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:02:06,577 INFO 28812 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:02:06,577 INFO 28812 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:02:06,577 INFO 28812 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:02:08,127 INFO 43332 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:02:08,127 INFO 43332 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:02:08,127 INFO 43332 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:02:23,527 INFO 43516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:02:23,527 INFO 43516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:02:23,527 INFO 43516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:04:46,054 INFO 45512 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 51913948ms at 2023-05-21 04:30:00.002
+2023-05-20 14:04:46,055 INFO 45512 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 35713946ms at 2023-05-21 00:00:00.001
+2023-05-20 14:04:46,055 INFO 45512 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 35714945ms at 2023-05-21 00:00:01.000
+2023-05-20 14:04:45,807 INFO 45680 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:04:45,807 INFO 45680 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:04:45,807 INFO 45680 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:03,367 INFO 38492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:03,367 INFO 38492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:03,367 INFO 38492 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:12,491 INFO 45464 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:12,491 INFO 45464 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:12,491 INFO 45464 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:17,005 INFO 39792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:17,005 INFO 39792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:17,005 INFO 39792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:22,132 INFO 44596 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:22,132 INFO 44596 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:22,132 INFO 44596 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:27,911 INFO 41736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:27,911 INFO 41736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:27,911 INFO 41736 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:29,473 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:29,473 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:29,473 INFO 45872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:39,767 INFO 45420 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:39,767 INFO 45420 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:39,767 INFO 45420 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:05:45,999 INFO 37284 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:05:46,000 INFO 37284 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:05:46,000 INFO 37284 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:06:17,484 INFO 46012 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:06:17,484 INFO 46012 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:06:17,484 INFO 46012 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:07:00,264 INFO 1244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:07:00,264 INFO 1244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:07:00,264 INFO 1244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:10:51,110 INFO 34084 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 51548892ms at 2023-05-21 04:30:00.002
+2023-05-20 14:10:51,111 INFO 34084 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 35348890ms at 2023-05-21 00:00:00.001
+2023-05-20 14:10:51,111 INFO 34084 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 35349889ms at 2023-05-21 00:00:01.000
+2023-05-20 14:10:50,835 INFO 31128 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:10:50,835 INFO 31128 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:10:50,835 INFO 31128 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:11:59,606 INFO 23080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:11:59,606 INFO 23080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:11:59,606 INFO 23080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:13:01,293 INFO 39016 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:13:01,293 INFO 39016 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:13:01,293 INFO 39016 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:13:46,909 INFO 30944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:13:46,909 INFO 30944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:13:46,909 INFO 30944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:13:52,924 INFO 24844 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:13:52,924 INFO 24844 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:13:52,924 INFO 24844 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:13:56,209 INFO 41116 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:13:56,209 INFO 41116 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:13:56,209 INFO 41116 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:15:19,493 INFO 45828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:15:19,493 INFO 45828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:15:19,493 INFO 45828 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:15:21,739 INFO 46056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:15:21,739 INFO 46056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:15:21,739 INFO 46056 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:16:00,745 INFO 25896 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 51239257ms at 2023-05-21 04:30:00.002
+2023-05-20 14:16:00,745 INFO 25896 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 35039255ms at 2023-05-21 00:00:00.000
+2023-05-20 14:16:00,745 INFO 25896 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 35040255ms at 2023-05-21 00:00:01.000
+2023-05-20 14:16:00,493 INFO 41516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:16:00,493 INFO 41516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:16:00,493 INFO 41516 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:17:05,862 INFO 41036 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:17:05,862 INFO 41036 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:17:05,862 INFO 41036 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-20 14:17:09,353 INFO 25792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-20 14:17:09,353 INFO 25792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-20 14:17:09,353 INFO 25792 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 11:41:13,287 INFO 51028 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 60526715ms at 2023-05-22 04:30:00.002
+2023-05-21 11:41:13,287 INFO 51028 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 44326713ms at 2023-05-22 00:00:00.000
+2023-05-21 11:41:13,287 INFO 51028 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 44327713ms at 2023-05-22 00:00:01.000
+2023-05-21 11:41:12,961 INFO 49264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 11:41:12,961 INFO 49264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 11:41:12,961 INFO 49264 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 11:41:14,309 INFO 42104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 11:41:14,309 INFO 42104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 11:41:14,309 INFO 42104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 11:41:15,786 INFO 42068 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 11:41:15,786 INFO 42068 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 11:41:15,786 INFO 42068 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 16:59:17,372 INFO 53104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 16:59:17,372 INFO 53104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 16:59:17,372 INFO 53104 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 16:59:19,375 INFO 8868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 16:59:19,375 INFO 8868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 16:59:19,375 INFO 8868 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:00:15,461 INFO 8452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:00:15,461 INFO 8452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:00:15,461 INFO 8452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:00:19,405 INFO 44872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:00:19,405 INFO 44872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:00:19,405 INFO 44872 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:00:27,640 INFO 20588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:00:27,640 INFO 20588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:00:27,640 INFO 20588 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:00:40,244 INFO 22328 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:00:40,244 INFO 22328 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:00:40,244 INFO 22328 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:00:44,541 INFO 41084 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:00:44,541 INFO 41084 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:00:44,541 INFO 41084 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:38:23,958 INFO 44236 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:38:23,958 INFO 44236 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:38:23,958 INFO 44236 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:38:37,903 INFO 36024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:38:37,904 INFO 36024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:38:37,904 INFO 36024 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:38:45,087 INFO 43188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:38:45,087 INFO 43188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:38:45,087 INFO 43188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:38:47,496 INFO 13556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:38:47,496 INFO 13556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:38:47,496 INFO 13556 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:39:12,836 INFO 18688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:39:12,836 INFO 18688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:39:12,836 INFO 18688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:39:15,848 INFO 19076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:39:15,848 INFO 19076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:39:15,848 INFO 19076 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:39:25,420 INFO 49060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:39:25,420 INFO 49060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:39:25,420 INFO 49060 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:40:20,584 INFO 35188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:40:20,584 INFO 35188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:40:20,584 INFO 35188 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:40:22,046 INFO 43224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:40:22,046 INFO 43224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:40:22,046 INFO 43224 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:40:33,416 INFO 47000 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:40:33,416 INFO 47000 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:40:33,416 INFO 47000 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:40:48,090 INFO 49984 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:40:48,090 INFO 49984 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:40:48,090 INFO 49984 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-21 17:47:12,677 INFO 7740 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 38567325ms at 2023-05-22 04:30:00.002
+2023-05-21 17:47:12,677 INFO 7740 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 22367323ms at 2023-05-22 00:00:00.000
+2023-05-21 17:47:12,677 INFO 7740 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 22368323ms at 2023-05-22 00:00:01.000
+2023-05-21 17:47:12,430 INFO 45504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-21 17:47:12,430 INFO 45504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-21 17:47:12,430 INFO 45504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-23 20:18:43,583 INFO 16768 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 29476419ms at 2023-05-24 04:30:00.002
+2023-05-23 20:18:43,583 INFO 16768 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 13276417ms at 2023-05-24 00:00:00.000
+2023-05-23 20:18:43,583 INFO 16768 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 13277417ms at 2023-05-24 00:00:01.000
+2023-05-23 20:18:43,240 INFO 63152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-23 20:18:43,240 INFO 63152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-23 20:18:43,240 INFO 63152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-23 20:18:45,616 INFO 55612 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-23 20:18:45,616 INFO 55612 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-23 20:18:45,616 INFO 55612 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-23 21:16:17,541 INFO 62924 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 26022460ms at 2023-05-24 04:30:00.001
+2023-05-23 21:16:17,542 INFO 62924 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 9822459ms at 2023-05-24 00:00:00.000
+2023-05-23 21:16:17,542 INFO 62924 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 9823458ms at 2023-05-24 00:00:01.000
+2023-05-23 21:16:17,242 INFO 64252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-23 21:16:17,242 INFO 64252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-23 21:16:17,242 INFO 64252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-24 08:53:45,266 INFO 47272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-24 08:53:45,266 INFO 47272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-24 08:53:45,266 INFO 47272 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-24 08:53:45,585 INFO 58232 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 70574418ms at 2023-05-25 04:30:00.003
+2023-05-24 08:53:45,585 INFO 58232 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 54374415ms at 2023-05-25 00:00:00.000
+2023-05-24 08:53:45,585 INFO 58232 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 54375415ms at 2023-05-25 00:00:01.000
+2023-05-24 08:53:47,611 INFO 65132 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-24 08:53:47,611 INFO 65132 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-24 08:53:47,611 INFO 65132 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-24 20:17:05,499 INFO 64824 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 29574503ms at 2023-05-25 04:30:00.002
+2023-05-24 20:17:05,499 INFO 64824 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 13374501ms at 2023-05-25 00:00:00.000
+2023-05-24 20:17:05,499 INFO 64824 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 13375501ms at 2023-05-25 00:00:01.000
+2023-05-24 20:17:05,166 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-24 20:17:05,166 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-24 20:17:05,166 INFO 45780 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-24 20:17:06,846 INFO 58032 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-24 20:17:06,846 INFO 58032 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-24 20:17:06,846 INFO 58032 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-25 20:02:21,073 INFO 47296 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 30458928ms at 2023-05-26 04:30:00.001
+2023-05-25 20:02:21,074 INFO 47296 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 14258926ms at 2023-05-26 00:00:00.000
+2023-05-25 20:02:21,074 INFO 47296 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 14259926ms at 2023-05-26 00:00:01.000
+2023-05-25 20:02:20,738 INFO 48020 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-25 20:02:20,738 INFO 48020 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-25 20:02:20,738 INFO 48020 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-25 20:02:22,473 INFO 69212 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-25 20:02:22,473 INFO 69212 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-25 20:02:22,473 INFO 69212 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-26 19:31:25,945 INFO 77888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-26 19:31:25,945 INFO 77888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-26 19:31:25,945 INFO 77888 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-26 19:31:26,287 INFO 74768 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 32313715ms at 2023-05-27 04:30:00.002
+2023-05-26 19:31:26,287 INFO 74768 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 16113713ms at 2023-05-27 00:00:00.000
+2023-05-26 19:31:26,288 INFO 74768 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 16114713ms at 2023-05-27 00:00:01.001
+2023-05-26 19:31:28,563 INFO 75532 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-26 19:31:28,563 INFO 75532 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-26 19:31:28,563 INFO 75532 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-27 10:15:14,903 INFO 78080 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 65685099ms at 2023-05-28 04:30:00.002
+2023-05-27 10:15:14,904 INFO 78080 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 49485096ms at 2023-05-28 00:00:00.000
+2023-05-27 10:15:14,904 INFO 78080 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 49486096ms at 2023-05-28 00:00:01.000
+2023-05-27 10:15:14,558 INFO 80244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-27 10:15:14,558 INFO 80244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-27 10:15:14,558 INFO 80244 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-27 10:15:16,263 INFO 42944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-27 10:15:16,264 INFO 42944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-27 10:15:16,264 INFO 42944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-29 19:06:56,280 INFO 2220 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 33783723ms at 2023-05-30 04:30:00.003
+2023-05-29 19:06:56,280 INFO 2220 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 17583720ms at 2023-05-30 00:00:00.000
+2023-05-29 19:06:56,280 INFO 2220 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 17584720ms at 2023-05-30 00:00:01.000
+2023-05-29 19:06:55,922 INFO 58452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-29 19:06:55,922 INFO 58452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-29 19:06:55,922 INFO 58452 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-29 19:06:57,693 INFO 26080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-29 19:06:57,693 INFO 26080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-29 19:06:57,693 INFO 26080 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-29 20:26:21,071 INFO 83208 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 29018931ms at 2023-05-30 04:30:00.002
+2023-05-29 20:26:21,071 INFO 83208 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 12818929ms at 2023-05-30 00:00:00.000
+2023-05-29 20:26:21,071 INFO 83208 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 12819929ms at 2023-05-30 00:00:01.000
+2023-05-29 20:26:20,706 INFO 80880 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-29 20:26:20,706 INFO 80880 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-29 20:26:20,706 INFO 80880 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-29 20:26:22,597 INFO 38688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-29 20:26:22,597 INFO 38688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-29 20:26:22,597 INFO 38688 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-29 20:39:22,347 INFO 88652 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 28237655ms at 2023-05-30 04:30:00.002
+2023-05-29 20:39:22,348 INFO 88652 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 12037652ms at 2023-05-30 00:00:00.000
+2023-05-29 20:39:22,348 INFO 88652 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 12038652ms at 2023-05-30 00:00:01.000
+2023-05-29 20:39:22,077 INFO 61040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-29 20:39:22,077 INFO 61040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-29 20:39:22,077 INFO 61040 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-30 19:17:34,797 INFO 63240 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 33145205ms at 2023-05-31 04:30:00.002
+2023-05-30 19:17:34,798 INFO 63240 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 16945203ms at 2023-05-31 00:00:00.001
+2023-05-30 19:17:34,798 INFO 63240 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 16946202ms at 2023-05-31 00:00:01.000
+2023-05-30 19:17:34,434 INFO 95320 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-30 19:17:34,434 INFO 95320 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-30 19:17:34,434 INFO 95320 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-30 19:17:35,855 INFO 95440 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-30 19:17:35,855 INFO 95440 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-30 19:17:35,855 INFO 95440 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-30 19:17:37,405 INFO 95540 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-30 19:17:37,405 INFO 95540 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-30 19:17:37,405 INFO 95540 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-05-30 19:18:22,240 INFO 85216 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 33097762ms at 2023-05-31 04:30:00.002
+2023-05-30 19:18:22,240 INFO 85216 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 16897760ms at 2023-05-31 00:00:00.000
+2023-05-30 19:18:22,241 INFO 85216 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 16898759ms at 2023-05-31 00:00:01.000
+2023-05-30 19:18:21,991 INFO 95968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-05-30 19:18:21,991 INFO 95968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-05-30 19:18:21,991 INFO 95968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 16:53:25,426 INFO 105584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 16:53:25,426 INFO 105584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 16:53:25,426 INFO 105584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 16:53:26,987 INFO 95864 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 41793015ms at 2023-06-02 04:30:00.002
+2023-06-01 16:53:26,988 INFO 95864 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 25593012ms at 2023-06-02 00:00:00.000
+2023-06-01 16:53:26,988 INFO 95864 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 25594012ms at 2023-06-02 00:00:01.000
+2023-06-01 16:53:28,264 INFO 91252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 16:53:28,264 INFO 91252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 16:53:28,264 INFO 91252 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 16:53:31,187 INFO 94260 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 16:53:31,187 INFO 94260 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 16:53:31,187 INFO 94260 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 20:28:49,602 INFO 1752 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 28870400ms at 2023-06-02 04:30:00.002
+2023-06-01 20:28:49,603 INFO 1752 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 12670398ms at 2023-06-02 00:00:00.000
+2023-06-01 20:28:49,603 INFO 1752 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 12671397ms at 2023-06-02 00:00:01.000
+2023-06-01 20:28:49,255 INFO 9512 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 20:28:49,255 INFO 9512 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 20:28:49,255 INFO 9512 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 20:28:50,557 INFO 15152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 20:28:50,557 INFO 15152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 20:28:50,557 INFO 15152 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-01 20:28:52,156 INFO 17820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-01 20:28:52,156 INFO 17820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-01 20:28:52,156 INFO 17820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-02 10:36:45,389 INFO 12584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-02 10:36:45,389 INFO 12584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-02 10:36:45,389 INFO 12584 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-02 10:36:47,416 INFO 21604 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 64392586ms at 2023-06-03 04:30:00.002
+2023-06-02 10:36:47,416 INFO 21604 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 48192584ms at 2023-06-03 00:00:00.000
+2023-06-02 10:36:47,417 INFO 21604 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 48193584ms at 2023-06-03 00:00:01.001
+2023-06-02 10:36:48,356 INFO 14820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-02 10:36:48,356 INFO 14820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-02 10:36:48,356 INFO 14820 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-02 10:36:51,267 INFO 18120 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-02 10:36:51,267 INFO 18120 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-02 10:36:51,267 INFO 18120 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-03 19:36:45,515 INFO 25572 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 31994488ms at 2023-06-04 04:30:00.003
+2023-06-03 19:36:45,516 INFO 25572 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 15794484ms at 2023-06-04 00:00:00.000
+2023-06-03 19:36:45,516 INFO 25572 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 15795484ms at 2023-06-04 00:00:01.000
+2023-06-03 19:36:45,134 INFO 988 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-03 19:36:45,134 INFO 988 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-03 19:36:45,134 INFO 988 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-03 19:36:46,494 INFO 22944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-03 19:36:46,494 INFO 22944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-03 19:36:46,494 INFO 22944 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-03 19:36:47,894 INFO 7292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-03 19:36:47,894 INFO 7292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-03 19:36:47,894 INFO 7292 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 10:07:05,934 INFO 32488 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 66174068ms at 2023-06-05 04:30:00.002
+2023-06-04 10:07:05,935 INFO 32488 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 49974066ms at 2023-06-05 00:00:00.001
+2023-06-04 10:07:05,935 INFO 32488 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 49975065ms at 2023-06-05 00:00:01.000
+2023-06-04 10:07:05,554 INFO 14956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 10:07:05,554 INFO 14956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 10:07:05,554 INFO 14956 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 10:07:06,881 INFO 14704 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 10:07:06,881 INFO 14704 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 10:07:06,881 INFO 14704 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 10:07:08,266 INFO 17504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 10:07:08,266 INFO 17504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 10:07:08,266 INFO 17504 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 12:06:32,186 INFO 916 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 12:06:32,186 INFO 916 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 12:06:32,186 INFO 916 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 12:06:32,469 INFO 34860 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 59007533ms at 2023-06-05 04:30:00.002
+2023-06-04 12:06:32,470 INFO 34860 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 42807531ms at 2023-06-05 00:00:00.001
+2023-06-04 12:06:32,470 INFO 34860 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 42808530ms at 2023-06-05 00:00:01.000
+2023-06-04 12:06:33,816 INFO 12968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 12:06:33,816 INFO 12968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 12:06:33,816 INFO 12968 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 20:50:25,281 INFO 9036 [Timer] E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js next time will execute after 27574721ms at 2023-06-05 04:30:00.002
+2023-06-04 20:50:25,281 INFO 9036 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js next time will execute after 11374719ms at 2023-06-05 00:00:00.000
+2023-06-04 20:50:25,281 INFO 9036 [Timer] E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js next time will execute after 11375719ms at 2023-06-05 00:00:01.000
+2023-06-04 20:50:25,007 INFO 11832 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 20:50:25,007 INFO 11832 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 20:50:25,007 INFO 11832 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js
+2023-06-04 20:50:26,603 INFO 31660 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-multipart\app\schedule\clean_tmpdir.js
+2023-06-04 20:50:26,603 INFO 31660 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\clean_log.js
+2023-06-04 20:50:26,603 INFO 31660 [egg-schedule]: register schedule E:\self-file\cli-server\node_modules\egg-logrotator\app\schedule\rotate_by_file.js

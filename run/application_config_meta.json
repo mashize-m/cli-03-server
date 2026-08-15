@@ -1,0 +1,292 @@
+{
+  "keys": "E:\\self-file\\cli-server\\config\\config.default.js",
+  "middleware": "E:\\self-file\\cli-server\\config\\config.default.js",
+  "security": {
+    "csrf": {
+      "enable": "E:\\self-file\\cli-server\\config\\config.default.js",
+      "type": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "ignoreJSON": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "useSession": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "cookieName": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "sessionName": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "headerName": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "bodyName": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "queryName": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "supportedRequests": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "refererWhiteList": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "domainWhiteList": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+    "protocolWhiteList": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+    "defaultMiddleware": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+    "xframe": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "hsts": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.local.js",
+      "maxAge": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "includeSubdomains": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "dta": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "methodnoallow": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "noopen": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "nosniff": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "referrerPolicy": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "xssProtection": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "value": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "csp": {
+      "enable": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "policy": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    },
+    "ssrf": {
+      "ipBlackList": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "ipExceptionList": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js",
+      "checkAddress": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+    }
+  },
+  "mysql": {
+    "client": {
+      "host": "E:\\self-file\\cli-server\\config\\config.default.js",
+      "port": "E:\\self-file\\cli-server\\config\\config.default.js",
+      "user": "E:\\self-file\\cli-server\\config\\config.default.js",
+      "password": "E:\\self-file\\cli-server\\config\\config.default.js",
+      "database": "E:\\self-file\\cli-server\\config\\config.default.js"
+    },
+    "app": "E:\\self-file\\cli-server\\config\\config.default.js",
+    "agent": "E:\\self-file\\cli-server\\config\\config.default.js",
+    "default": {
+      "database": "E:\\self-file\\cli-server\\node_modules\\egg-mysql\\config\\config.default.js",
+      "connectionLimit": "E:\\self-file\\cli-server\\node_modules\\egg-mysql\\config\\config.default.js"
+    }
+  },
+  "session": {
+    "maxAge": "E:\\self-file\\cli-server\\node_modules\\egg-session\\config\\config.default.js",
+    "key": "E:\\self-file\\cli-server\\node_modules\\egg-session\\config\\config.default.js",
+    "httpOnly": "E:\\self-file\\cli-server\\node_modules\\egg-session\\config\\config.default.js",
+    "encrypt": "E:\\self-file\\cli-server\\node_modules\\egg-session\\config\\config.default.js",
+    "logValue": "E:\\self-file\\cli-server\\node_modules\\egg-session\\config\\config.default.js"
+  },
+  "helper": {
+    "shtml": "E:\\self-file\\cli-server\\node_modules\\egg-security\\config\\config.default.js"
+  },
+  "jsonp": {
+    "limit": "E:\\self-file\\cli-server\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "callback": "E:\\self-file\\cli-server\\node_modules\\egg-jsonp\\config\\config.default.js",
+    "csrf": "E:\\self-file\\cli-server\\node_modules\\egg-jsonp\\config\\config.default.js"
+  },
+  "onerror": {
+    "errorPageUrl": "E:\\self-file\\cli-server\\node_modules\\egg-onerror\\config\\config.default.js",
+    "appErrorFilter": "E:\\self-file\\cli-server\\node_modules\\egg-onerror\\config\\config.default.js",
+    "templatePath": "E:\\self-file\\cli-server\\node_modules\\egg-onerror\\config\\config.default.js"
+  },
+  "i18n": {
+    "defaultLocale": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js",
+    "dirs": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js",
+    "queryField": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieField": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieDomain": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js",
+    "cookieMaxAge": "E:\\self-file\\cli-server\\node_modules\\egg-i18n\\config\\config.default.js"
+  },
+  "watcher": {
+    "type": "E:\\self-file\\cli-server\\node_modules\\egg-watcher\\config\\config.local.js",
+    "eventSources": {
+      "default": "E:\\self-file\\cli-server\\node_modules\\egg-watcher\\config\\config.default.js",
+      "development": "E:\\self-file\\cli-server\\node_modules\\egg-watcher\\config\\config.default.js"
+    }
+  },
+  "customLogger": {
+    "scheduleLogger": {
+      "consoleLevel": "E:\\self-file\\cli-server\\node_modules\\egg-schedule\\config\\config.default.js",
+      "file": "E:\\self-file\\cli-server\\node_modules\\egg-schedule\\config\\config.default.js"
+    }
+  },
+  "schedule": {
+    "directory": "E:\\self-file\\cli-server\\node_modules\\egg-schedule\\config\\config.default.js"
+  },
+  "multipart": {
+    "mode": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "autoFields": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "defaultCharset": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldNameSize": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fieldSize": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fields": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileSize": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "files": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "fileExtensions": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "whitelist": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "allowArrayField": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "tmpdir": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+    "cleanSchedule": {
+      "cron": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js",
+      "disable": "E:\\self-file\\cli-server\\node_modules\\egg-multipart\\config\\config.default.js"
+    }
+  },
+  "development": {
+    "watchDirs": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js",
+    "ignoreDirs": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js",
+    "fastReady": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js",
+    "reloadOnDebug": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideDefault": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js",
+    "overrideIgnore": "E:\\self-file\\cli-server\\node_modules\\egg-development\\config\\config.default.js"
+  },
+  "logrotator": {
+    "filesRotateByHour": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "hourDelimiter": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "filesRotateBySize": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFileSize": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxFiles": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "rotateDuration": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js",
+    "maxDays": "E:\\self-file\\cli-server\\node_modules\\egg-logrotator\\config\\config.default.js"
+  },
+  "static": {
+    "prefix": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js",
+    "dir": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js",
+    "dynamic": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js",
+    "preload": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js",
+    "buffer": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js",
+    "maxFiles": "E:\\self-file\\cli-server\\node_modules\\egg-static\\config\\config.default.js"
+  },
+  "view": {
+    "root": "E:\\self-file\\cli-server\\node_modules\\egg-view\\config\\config.default.js",
+    "cache": "E:\\self-file\\cli-server\\node_modules\\egg-view\\config\\config.local.js",
+    "defaultExtension": "E:\\self-file\\cli-server\\node_modules\\egg-view\\config\\config.default.js",
+    "defaultViewEngine": "E:\\self-file\\cli-server\\node_modules\\egg-view\\config\\config.default.js",
+    "mapping": "E:\\self-file\\cli-server\\node_modules\\egg-view\\config\\config.default.js"
+  },
+  "env": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "name": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "cookies": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "proxy": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "maxIpsCount": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "maxProxyCount": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "protocolHeaders": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "ipHeaders": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "hostHeaders": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "pkg": {
+    "name": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "version": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "description": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "main": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "scripts": {
+      "dev": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "test": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "cov": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "debug": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    },
+    "author": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "license": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "dependencies": {
+      "egg": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "egg-bin": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "egg-mysql": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    },
+    "devDependencies": {
+      "egg-mock": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "baseDir": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "HOME": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "rundir": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "dump": {
+    "ignore": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "confusedConfigurations": {
+    "bodyparser": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "notFound": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "sitefile": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "middlewares": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "httpClient": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "notfound": {
+    "pageUrl": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "siteFile": {
+    "/favicon.ico": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "cacheControl": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "bodyParser": {
+    "enable": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "formLimit": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "jsonLimit": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "textLimit": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "strict": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "queryString": {
+      "arrayLimit": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "depth": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "parameterLimit": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    },
+    "onerror": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "logger": {
+    "dir": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "encoding": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "env": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "level": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "consoleLevel": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "disableConsoleAfterReady": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "outputJSON": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "buffer": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "appLogName": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "coreLogName": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "agentLogName": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "errorLogName": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "coreLogger": {
+      "consoleLevel": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.local.js"
+    },
+    "allowDebugAtProd": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "enablePerformanceTimer": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "httpclient": {
+    "enableDNSCache": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheLookupInterval": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "dnsCacheMaxLength": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "request": {
+      "timeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpAgent": {
+      "keepAlive": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    },
+    "httpsAgent": {
+      "keepAlive": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "freeSocketTimeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "maxSockets": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "maxFreeSockets": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "meta": {
+    "enable": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "logging": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "coreMiddleware": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "workerStartTimeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "serverTimeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+  "cluster": {
+    "listen": {
+      "path": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "port": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+      "hostname": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+    }
+  },
+  "clusterClient": {
+    "maxWaitTime": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js",
+    "responseTimeout": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+  },
+  "onClientError": "E:\\self-file\\cli-server\\node_modules\\egg\\config\\config.default.js"
+}
